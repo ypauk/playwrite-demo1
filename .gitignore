@@ -1,0 +1,28 @@
+# Python (віртуальне середовище та кеш)
+.venv/
+venv/
+ENV/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# IDE - PyCharm (JetBrains)
+.idea/
+.idea_modules/
+cmake-build-*/
+*.iws
+out/
+
+# Дані та результати (щоб не засмічувати репозиторій великими файлами)
+data/*.csv
+data/*.json
+data/images/
+*.log
+
+# Файли налаштувань та секрети
+.env
+.python-version
+
+# Системні файли
+.DS_Store
+Thumbs.db
